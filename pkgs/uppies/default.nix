@@ -7,7 +7,7 @@
 
 buildGoModule (finalAttrs: {
   pname = "uppies";
-  version = "1.1.0-unstable-2026-12-30";
+  version = "nightly-2026-12-31-b24fd4f-3-1-unstable-2026-12-30";
 
   src = fetchFromGitHub {
     owner = "schmayterling";
